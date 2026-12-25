@@ -1,5 +1,7 @@
 # AGENTS.md Validator (Apify)
 
+Product page: https://xsi-hq.github.io/paid-apify-catalog/agents-md-validator/
+
 GitHub Action that runs the public Apify Actor [xsi/agents-md-validator](https://apify.com/xsi/agents-md-validator) and writes the dataset rows to results.json.
 
 The Actor is paid per event on Apify and is billed to the Apify account whose token you provide. No Base USDC wallet is needed.
